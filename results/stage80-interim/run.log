@@ -98,3 +98,5 @@ step-0 loss identical across journaled runs: True
 42/192 runs complete
 backup pushed: 42 finished runs
 43/192 runs complete
+backup pushed: 43 finished runs
+44/192 runs complete
