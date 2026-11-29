@@ -1,0 +1,42 @@
+{
+  "status": "replay passed; per-example gradient tolerance not met",
+  "stage": 68,
+  "result_sha256": "317cf0ba5f6a77bbab15cf71b035a964627515aada8a9f0b5982344f311b5a70",
+  "records_sha256": "25d5e1862539cfbf4e5a0a639e35b611d775e74658129ef0722d5b71281fe92e",
+  "checks": {
+    "runs_replayed": 32,
+    "choices_compared": 1512,
+    "per_example_gradient": [
+      {
+        "max_abs_difference": 2.864282578229904e-06,
+        "entries_outside_preregistered_tolerance": 32,
+        "entries": 540672,
+        "relative_l2_difference": 1.6868827515281737e-05,
+        "cosine": 1.0000288486480713
+      },
+      {
+        "max_abs_difference": 5.0067901611328125e-06,
+        "entries_outside_preregistered_tolerance": 8,
+        "entries": 540672,
+        "relative_l2_difference": 1.6197614968405105e-05,
+        "cosine": 1.000025749206543
+      },
+      {
+        "max_abs_difference": 3.17208468914032e-06,
+        "entries_outside_preregistered_tolerance": 11,
+        "entries": 540672,
+        "relative_l2_difference": 1.6204880012082867e-05,
+        "cosine": 1.000028371810913
+      },
+      {
+        "max_abs_difference": 5.8785080909729e-06,
+        "entries_outside_preregistered_tolerance": 10,
+        "entries": 540672,
+        "relative_l2_difference": 1.4455108612310141e-05,
+        "cosine": 1.0000295639038086
+      }
+    ],
+    "per_example_gradient_within_preregistered_tolerance": false
+  },
+  "notes": "Step times are not replayable; all choices and losses were recomputed exactly. See checks.per_example_gradient for the batched-versus-separate gradient comparison."
+}
