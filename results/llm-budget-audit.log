@@ -29,3 +29,4 @@ Token indices sequence length is longer than the specified maximum sequence leng
 == resumed 2026-11-29T15:03:19Z python Python 3.12.3 torch 2.5.1+cpu
 Token indices sequence length is longer than the specified maximum sequence length for this model (374591 > 131072). Running this sequence through the model will result in indexing errors
 0.9 33002 random replayed
+0.9 33002 loss4 replayed
