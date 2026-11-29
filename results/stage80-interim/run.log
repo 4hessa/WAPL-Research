@@ -74,3 +74,6 @@ backup pushed: 30 finished runs
 31/192 runs complete
 backup pushed: 31 finished runs
 32/192 runs complete
+backup pushed: 32 finished runs
+step-0 loss identical across journaled runs: True
+33/192 runs complete
