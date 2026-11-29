@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "stage": 66,
+  "result_sha256": "ab4afb0ede3b988fc273028123cf5f086ccfb6cbad14c2a71795931188f41ff9",
+  "records_sha256": "0ea907c04b3102da71d182d1b1a556bb38f52a9411f62a0db42630533b2467c9",
+  "checks": {
+    "runs_replayed": 24,
+    "choices_compared": 1536,
+    "losses_compared": 96
+  },
+  "notes": "Step times are not replayable; all choices and checkpoint losses were recomputed exactly on the audit host."
+}
